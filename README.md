@@ -26,7 +26,9 @@ I am seeking a final-year internship (PFE 2027) in hardware design, FPGA, ASIC o
 | FPGA | Quartus Prime, Cyclone V, synthesis, TimeQuest |
 | ASIC | Yosys, OpenROAD, OpenSTA, SDC, floorplanning, placement, CTS, routing |
 | Design for test | Scan chains, scan patterns, targeted stuck-at fault simulation |
-| Interfaces | AXI4-Lite, UART |
+| Embedded systems | STM32 (ARM Cortex-M), STM32CubeIDE, Embedded C, STM32 HAL, FreeRTOS |
+| PCB design | KiCad, schematic capture, two-layer PCB, ERC/DRC, Gerber files |
+| Interfaces | AXI4-Lite, UART, SPI, I2C, ADC, SWD |
 | Development | C, C++, Python, Git, GitHub, VS Code |
 
 ---
@@ -60,6 +62,19 @@ Backpressure verification, external I/O timing closure and physical FPGA-board v
 Physical sign-off and exhaustive fault coverage are not established; antenna and capacitance violations remain.
 
 [Explore repository](https://github.com/fatimazahraeidrissijaouzi-eng/AES_128_ASIC_Project) · [Final timing report](https://github.com/fatimazahraeidrissijaouzi-eng/AES_128_ASIC_Project/blob/main/reports/physical_dft/6_finish.rpt)
+
+### 03 — STM32 Data Acquisition Board & Real-Time Embedded System
+
+**STM32F103C8Tx · KiCad · STM32CubeIDE · Embedded C · FreeRTOS**
+
+- Designed a custom two-layer PCB with ADC, UART, I2C, SPI and SWD interfaces.
+- Routed the board and generated Gerber and drill fabrication files.
+- Developed STM32 HAL firmware with ADC acquisition and communication tasks using FreeRTOS.
+- Performed ERC/DRC checks, firmware compilation and separate ADC arithmetic tests.
+
+PCB fabrication, physical hardware testing and embedded runtime validation remain pending.
+
+[Explore repository](https://github.com/fatimazahraeidrissijaouzi-eng/STM32_Data_Acquisition)
 
 ---
 

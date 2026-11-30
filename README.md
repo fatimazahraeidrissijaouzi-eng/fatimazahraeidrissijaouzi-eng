@@ -1,7 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Fatima-Zahrae Idrissi Jaouzi — Digital Hardware Engineering" width="100%"></p>
 
 <h1 align="center">Hi, I'm Fatima-Zahrae</h1>
-<p align="center"><strong>Master's Student | Embedded Systems & Robotics</strong><br>Digital Hardware Design · FPGA · ASIC · RTL Verification</p>
+<p align="center"><strong>Master's Student | Embedded Systems & Robotics</strong><br>Digital Hardware · Embedded Systems · FPGA/ASIC · Automotive Validation</p>
 <p align="center">
 <img src="https://img.shields.io/badge/Focus-FPGA-0284c7?style=for-the-badge" alt="FPGA">
 <img src="https://img.shields.io/badge/Focus-ASIC-0f766e?style=for-the-badge" alt="ASIC">
@@ -15,7 +15,7 @@
 
 I am a Master's student interested in digital hardware architecture, functional verification and ASIC physical implementation. My projects explore the hardware development flow from RTL design and simulation to FPGA synthesis and ASIC layout.
 
-I am seeking a final-year internship (PFE 2027) in hardware design, FPGA, ASIC or SoC verification.
+I am seeking a final-year internship (PFE 2027) in hardware design, FPGA, ASIC, SoC verification, embedded systems or automotive testing and validation.
 
 ## Technical skills
 
@@ -29,6 +29,8 @@ I am seeking a final-year internship (PFE 2027) in hardware design, FPGA, ASIC o
 | Embedded systems | STM32 (ARM Cortex-M), STM32CubeIDE, Embedded C, STM32 HAL, FreeRTOS |
 | PCB design | KiCad, schematic capture, two-layer PCB, ERC/DRC, Gerber files |
 | Interfaces | AXI4-Lite, UART, SPI, I2C, ADC, SWD |
+| Automotive validation | AUTOSAR SWC, Simulink, Stateflow, MIL/SIL, preliminary HARA/FMEA, simulated CAN/CAN FD/LIN, selected UDS services, pytest |
+| Hardware safety | Memory parity, fault injection, SVA checkers |
 | Development | C, C++, Python, Git, GitHub, VS Code |
 
 ---
@@ -75,6 +77,24 @@ Physical sign-off and exhaustive fault coverage are not established; antenna and
 PCB fabrication, physical hardware testing and embedded runtime validation remain pending.
 
 [Explore repository](https://github.com/fatimazahraeidrissijaouzi-eng/STM32_Data_Acquisition)
+
+### 04 — ADAS ACC: AUTOSAR & Functional Safety Validation
+
+Simulink/Stateflow ACC controller, AUTOSAR Classic SWC, C/ARXML generation, preliminary HARA/FMEA and MIL/SIL equivalence on 1,001 samples. Reported 4/4 MATLAB tests and 6/6 Python data checks passed. Academic simulation only.
+
+[Explore repository](https://github.com/fatimazahraeidrissijaouzi-eng/ADAS-ACC-AUTOSAR-Validation)
+
+### 05 — Virtual ECU Communication & Diagnostic Validation
+
+C99, simulated CAN/CAN FD/LIN, selected UDS services, DTC management, Python and pytest. Reported 169/169 campaign checks (including overlapping regression checks), 66/66 pytest cases and 40 selected requirements traced to evidence. No physical ECU or HIL validation.
+
+[Explore repository](https://github.com/fatimazahraeidrissijaouzi-eng/Automotive-ECU-Diagnostic-Validation)
+
+### 06 — RISC-V SoC Safety & Fault Injection
+
+Safety extension of project 01 with byte-level memory parity, corrupted load blocking, SVA checkers and fault injection. Reported 33/33 functional checks, 63.24 MHz minimum reported Fmax and 14% Cyclone V ALM utilization. No physical board validation; portable rebuild and assertion statistics remain to be confirmed.
+
+[Explore repository](https://github.com/fatimazahraeidrissijaouzi-eng/RISC-V-SoC-Safety-Fault-Injection)
 
 ---
 
